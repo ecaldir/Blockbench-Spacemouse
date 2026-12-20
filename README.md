@@ -6,7 +6,7 @@ Smooth 6DoF viewport navigation in [Blockbench](https://www.blockbench.net) with
 
 - **Uses the 3DxWare driver's navigation.** Motion uses your 3DxWare settings and stays in sync with each frame Blockbench draws.
 - **Rotates around the model under the view.** Hit-testing finds the part of the model at the view centre or the mouse pointer and rotates around it. A pivot marker shows the rotation point.
-- **Works in every view.** Perspective, free orthographic, and locked side views. Rotating with the SpaceMouse in a side view picked with the X/Y/Z view gizmo unlocks it, so you can turn the model right away. Pan and zoom keep the side view locked. You can turn this off in the plugin settings.
+- **Works in every view.** Perspective, free orthographic, and locked side views. Rotating with the SpaceMouse in a side view picked with the X/Y/Z view gizmo unlocks it and switches to perspective, like dragging the gizmo, so you can turn the model right away. Pan and zoom keep the side view locked. You can turn this off in the plugin settings.
 - **Driver features work.** Fit, named views (Front, Top, Right, …), and zoom toward the pointer.
 - **Bind Blockbench actions to buttons.** Every Blockbench action appears in the 3Dconnexion Properties button editor.
 - **Works alongside the mouse.** After SpaceMouse motion, normal mouse orbiting continues from the same spot without jumping.
@@ -27,7 +27,7 @@ Smooth 6DoF viewport navigation in [Blockbench](https://www.blockbench.net) with
 ## Configuration
 
 - **Driver mode:** with Blockbench in front, open **3Dconnexion Properties**. Blockbench appears as its own application, with settings for speed, rotation centre, lock horizon and buttons.
-- **Plugin settings:** in **File → Plugins**, open SpaceMouse Navigation and go to its **Settings** tab. There you can choose the input mode (Auto, Driver only or Direct HID only), choose whether Fit and the named views frame all visible parts or only the selected parts, turn the pivot marker on or off, choose whether rotating unlocks side views, and tune the direct-mode speeds, deadzone, curve, smoothing, axis inversion and button actions.
+- **Plugin settings:** in **File → Plugins**, open SpaceMouse Navigation and go to its **Settings** tab. There you can choose the input mode (Auto, Driver only or Direct HID only), choose whether Fit and the named views frame all visible parts or only the selected parts, turn the pivot marker on or off, choose whether rotating unlocks side views and whether an unlocked view stays orthographic or switches to perspective, and tune the direct-mode speeds, deadzone, curve, smoothing, axis inversion and button actions.
 
 ## How it works
 
