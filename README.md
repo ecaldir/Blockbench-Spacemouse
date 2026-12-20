@@ -27,7 +27,7 @@ Smooth 6DoF viewport navigation in [Blockbench](https://www.blockbench.net) with
 ## Configuration
 
 - **Driver mode:** with Blockbench in front, open **3Dconnexion Properties**. Blockbench appears as its own application, with settings for speed, rotation centre, lock horizon and buttons.
-- **Plugin settings:** under **Settings → SpaceMouse** you can choose the input mode (Auto, Driver only or Direct HID only), turn the pivot marker on or off, and tune the direct-mode speeds, deadzone, curve, smoothing, axis inversion and button actions.
+- **Plugin settings:** in **File → Plugins**, open SpaceMouse Navigation and go to its **Settings** tab. There you can choose the input mode (Auto, Driver only or Direct HID only), choose whether Fit and the named views frame all visible parts or only the selected parts, turn the pivot marker on or off, and tune the direct-mode speeds, deadzone, curve, smoothing, axis inversion and button actions.
 
 ## How it works
 
@@ -41,7 +41,7 @@ Smooth 6DoF viewport navigation in [Blockbench](https://www.blockbench.net) with
 
 - **No connection in driver mode.** Make sure 3DxWare 10 is running. Open the developer console (Help → Developer → Open Dev Tools) and look for `[SpaceMouse]` messages.
 - **The view moves twice.** Set Input mode to "3DxWare driver only" so the direct HID path never starts.
-- **The camera won't roll.** This is by design: Blockbench's camera always stays upright. Turn on *Lock horizon* in 3Dconnexion Properties for the most natural feel.
+- **The view is rolled or upside down.** In driver mode the plugin shows exactly the camera pose 3DxWare computes, so the controls always match what's on screen. Turn on *Lock horizon* in 3Dconnexion Properties to keep the view upright. Dragging with the mouse also levels the camera again, smoothly; a plain click never moves the view.
 
 ## License
 
